@@ -1,0 +1,47 @@
+.page {
+  composes: scope from "./dashboard/dashboard.module.css";
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 72px 0;
+  text-align: center;
+}
+
+.content .code {
+  margin: 0 0 16px;
+  color: #ba0c2f;
+  font-family: "Dashboard Oswald", Impact, sans-serif;
+  font-size: clamp(6rem, 18vw, 10rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.content .message {
+  max-width: 480px;
+  margin: 24px auto 32px;
+  color: #57534f;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 48px 0;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+.page :global(.site-shell) {
+  min-height: 100svh;
+}
